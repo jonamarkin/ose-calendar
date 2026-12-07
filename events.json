@@ -72,6 +72,33 @@
     "original_date": "15 March, 2027"
   },
   {
+    "name": "ArgoCon Europe",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/argocon/",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-16",
+    "mode": "In-person",
+    "location": "Barcelona, Spain",
+    "original_date": "15 March, 2027"
+  },
+  {
+    "name": "BackstageCon Europe",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/backstagecon/",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-16",
+    "mode": "In-person",
+    "location": " Barcelona, Spain",
+    "original_date": "15 March, 2027"
+  },
+  {
+    "name": "Buildpacks Summit Europe",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/buildpacks-summit/",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-16",
+    "mode": "In-person",
+    "location": "Barcelona, Spain",
+    "original_date": "15 March, 2027"
+  },
+  {
     "name": "Southern California Linux Expo - SCaLE 24x",
     "url": "https://www.socallinuxexpo.org/",
     "start_date": "2027-04-01",
@@ -225,6 +252,24 @@
     "original_date": "18th - 19th June, 2027"
   },
   {
+    "name": "JuliaCon Global 2027",
+    "url": "https://juliacon.org/2027/",
+    "start_date": "2027-08-09",
+    "end_date": "2027-08-15",
+    "mode": "In-person",
+    "location": "Tallinn University of Technology, Tallinn, Estonia",
+    "original_date": "9th - 14th August, 2027"
+  },
+  {
+    "name": "KubeCon + CloudNativeCon Japan 2027",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/",
+    "start_date": "2027-08-25",
+    "end_date": "2027-08-27",
+    "mode": "In-person",
+    "location": "Yokohama, Japan",
+    "original_date": "25th - 26th August, 2027"
+  },
+  {
     "name": "FrOSCon",
     "url": "https://froscon.org/en/",
     "start_date": "2027-09-04",
@@ -232,6 +277,24 @@
     "mode": "Pending",
     "location": "Hochschule Bonn-Rhein-Sieg, Sankt Augustin, Germany",
     "original_date": "4th - 5th September, 2027"
+  },
+  {
+    "name": "DebConf27",
+    "url": "https://wiki.debian.org/DebConf/27",
+    "start_date": "2027-09-05",
+    "end_date": "2027-09-12",
+    "mode": "In-person",
+    "location": "Asahikawa, Japan",
+    "original_date": "5th - 11th September, 2027"
+  },
+  {
+    "name": "RustConf 2027",
+    "url": "https://rustconf.com/",
+    "start_date": "2027-09-07",
+    "end_date": "2027-09-11",
+    "mode": "Hybrid",
+    "location": "Vancouver, BC, Canada & Online",
+    "original_date": "7th - 10th September, 2027"
   },
   {
     "name": "Open Source Hardware Conference (OSHOP) 2027",
@@ -268,6 +331,15 @@
     "mode": "In-person",
     "location": "London, England",
     "original_date": "15th - 16th September, 2027"
+  },
+  {
+    "name": "Texas Linux Fest 2027",
+    "url": "https://www.texaslinuxfest.org/",
+    "start_date": "2027-09-17",
+    "end_date": "2027-09-19",
+    "mode": "In-person",
+    "location": "Texas, USA (venue TBA)",
+    "original_date": "17th - 18th September, 2027"
   },
   {
     "name": "CppCon 2027",
