@@ -99,6 +99,87 @@
     "original_date": "15 March, 2027"
   },
   {
+    "name": "CiliumCon Europe",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/ciliumcon/",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-16",
+    "mode": "In-person",
+    "location": "Barcelona, Spain",
+    "original_date": "15 March, 2027"
+  },
+  {
+    "name": "Cloud Native AI + Inference Day Europe",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cloud-native-ai-inference-day-europe/",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-16",
+    "mode": "In-person",
+    "location": "Barcelona, Spain",
+    "original_date": "15 March, 2027"
+  },
+  {
+    "name": "FluxCon Europe",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/fluxcon/",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-16",
+    "mode": "In-person",
+    "location": "Barcelona, Spain",
+    "original_date": "15 March, 2027"
+  },
+  {
+    "name": "KeyCloakCon Europe",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/keycloakcon/",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-16",
+    "mode": "In-person",
+    "location": "Barcelona, Spain",
+    "original_date": "15 March, 2027"
+  },
+  {
+    "name": "Kubernetes on Edge Day Europe",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/kubernetes-on-edge-day/",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-16",
+    "mode": "In-person",
+    "location": "Barcelona, Spain",
+    "original_date": "15 March, 2027"
+  },
+  {
+    "name": "NeoCloudCon Europe",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/neocloudcon/",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-16",
+    "mode": "In-person",
+    "location": "Barcelona, Spain",
+    "original_date": "15 March, 2027"
+  },
+  {
+    "name": "Observability Day Europe",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/observability-day/",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-16",
+    "mode": "In-person",
+    "location": "Barcelona, Spain",
+    "original_date": "15 March, 2027"
+  },
+  {
+    "name": "Open Source SecurityCon Europe",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-source-securitycon/",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-16",
+    "mode": "In-person",
+    "location": "Barcelona, Spain",
+    "original_date": "15 March, 2027"
+  },
+  {
+    "name": "Open Sovereign AI + Cloud Day Europe",
+    "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-sovereign-ai-cloud-day/",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-16",
+    "mode": "In-person",
+    "location": "Barcelona, Spain",
+    "original_date": "15 March, 2027"
+  },
+  {
     "name": "Southern California Linux Expo - SCaLE 24x",
     "url": "https://www.socallinuxexpo.org/",
     "start_date": "2027-04-01",
