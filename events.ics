@@ -4,8 +4,8 @@ PRODID:-//Open Source Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:uirv99evsph@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:tjyyiacmz9p@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270122T000000Z
 DTEND:20270123T000000Z
 SUMMARY:PyCon CI 2027
@@ -14,8 +14,8 @@ URL:https://pycon.ci/
 LOCATION:Abidjan, Côte d'Ivoire
 END:VEVENT
 BEGIN:VEVENT
-UID:9uogo0g60zi@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:jo2vpuc4cw@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270128T000000Z
 DTEND:20270129T000000Z
 SUMMARY:CHAOSScon Europe 2027
@@ -24,8 +24,8 @@ URL:https://www.chaoss.community/chaosscon-2027-eu/
 LOCATION:Brussels, Belgium
 END:VEVENT
 BEGIN:VEVENT
-UID:r68u7ay407s@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:zjvfcsxwf3k@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270130T000000Z
 DTEND:20270201T000000Z
 SUMMARY:FOSDEM 2027
@@ -34,8 +34,8 @@ URL:https://fosdem.org/2027/
 LOCATION:Brussels, Belgium
 END:VEVENT
 BEGIN:VEVENT
-UID:2l2tkl9v4ax@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:k4uhbmffvi@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270202T000000Z
 DTEND:20270203T000000Z
 SUMMARY:Quarkus:Dev 2027
@@ -44,8 +44,8 @@ URL:https://github.com/quarkusio/quarkus/discussions/57248
 LOCATION:Everywhere
 END:VEVENT
 BEGIN:VEVENT
-UID:by2kycfp82q@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:onokitxqhs@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270208T000000Z
 DTEND:20270209T000000Z
 SUMMARY:x402 {payload} North America
@@ -54,8 +54,8 @@ URL:https://events.linuxfoundation.org/x402-payload-north-america/
 LOCATION:San Francisco, CA
 END:VEVENT
 BEGIN:VEVENT
-UID:ctfu4fga2vv@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:9hwx2b2ri79@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270212T000000Z
 DTEND:20270213T000000Z
 SUMMARY:PyLadies Rivers In-Person Python Workshop
@@ -64,8 +64,8 @@ URL:https://pyladies-rivers.github.io/website/
 LOCATION:Port Harcourt, Rivers State, Nigeria
 END:VEVENT
 BEGIN:VEVENT
-UID:ko42tbbwt3i@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:tszb209mjv@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270312T000000Z
 DTEND:20270313T000000Z
 SUMMARY:PyCon SK 2027
@@ -74,8 +74,8 @@ URL:https://pycon.sk/
 LOCATION:FIIT STU, Bratislava, Slovakia
 END:VEVENT
 BEGIN:VEVENT
-UID:krywecu8hu@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:18kvvsv8elg@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:Agentics Day: MCP + Agents Europe
@@ -84,8 +84,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION:Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:c46t23iksg5@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:ltas57hz1fc@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:ArgoCon Europe
@@ -94,8 +94,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION:Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:ydnl5klerv@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:mcufvj7hy2f@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:BackstageCon Europe
@@ -104,8 +104,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION: Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:rwquqs4egb@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:gthlqzwft3@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:Buildpacks Summit Europe
@@ -114,8 +114,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION:Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:t8gdlnq56th@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:7mfcpm19904@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:CiliumCon Europe
@@ -124,8 +124,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION:Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:m2tlj35fkwr@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:l3ln3kd8wt@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:Cloud Native AI + Inference Day Europe
@@ -134,8 +134,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION:Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:yhw9g1x2jcc@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:rgowoczi6y@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:FluxCon Europe
@@ -144,8 +144,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION:Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:gtvpghp0hv@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:qxnay01sqsq@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:KeyCloakCon Europe
@@ -154,8 +154,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION:Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:dozxluyyz7a@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:1z7ms5x5tga@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:Kubernetes on Edge Day Europe
@@ -164,8 +164,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION:Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:ew58ljmjmxb@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:ujl2rz3teun@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:NeoCloudCon Europe
@@ -174,8 +174,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION:Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:dqy7rjvs7b@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:idtgv65tssh@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:Observability Day Europe
@@ -184,8 +184,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION:Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:y76quvlllh@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:81czfz4ym2v@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:Open Source SecurityCon Europe
@@ -194,8 +194,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION:Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:0mdimheqo5l@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:q5ci722xuf@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270315T000000Z
 DTEND:20270316T000000Z
 SUMMARY:Open Sovereign AI + Cloud Day Europe
@@ -204,8 +204,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-
 LOCATION:Barcelona, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:eqnj72b5v4a@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:qf7g1vssrbk@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270401T000000Z
 DTEND:20270405T000000Z
 SUMMARY:Southern California Linux Expo - SCaLE 24x
@@ -214,8 +214,8 @@ URL:https://www.socallinuxexpo.org/
 LOCATION:Pasadena, California, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:vq71oujksj@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:d427p7967b@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270409T000000Z
 DTEND:20270412T000000Z
 SUMMARY:WordCamp Asia 2027
@@ -224,8 +224,8 @@ URL:https://asia.wordcamp.org/2027/
 LOCATION:Penang Waterfront Convention Centre, Penang, Malaysia
 END:VEVENT
 BEGIN:VEVENT
-UID:4wjk6xgi0d8@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:f4psxs2zjk6@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270411T000000Z
 DTEND:20270413T000000Z
 SUMMARY:PyCon Austria 2027
@@ -234,8 +234,8 @@ URL:https://pycon.at/
 LOCATION:Eisenstadt, Austria
 END:VEVENT
 BEGIN:VEVENT
-UID:3mh8w8uanwz@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:pq31s8rdyp@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270413T000000Z
 DTEND:20270416T000000Z
 SUMMARY:Open Community Experience (OCX) 2027
@@ -244,8 +244,8 @@ URL:https://www.ocxconf.org/
 LOCATION:Tour & Taxis, Brussels, Belgium
 END:VEVENT
 BEGIN:VEVENT
-UID:l7szetc044p@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:619n6he6tg3@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270416T000000Z
 DTEND:20270419T000000Z
 SUMMARY:PyTexas 2027
@@ -254,8 +254,8 @@ URL:https://pytexas.org/2027
 LOCATION:Austin Central Library, Austin, Texas, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:almqsmrxhfr@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:8qrm13lc6r5@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270419T000000Z
 DTEND:20270421T000000Z
 SUMMARY:foss-north 2027
@@ -264,8 +264,8 @@ URL:https://foss-north.se/2027/
 LOCATION:Gothenburg, Sweden
 END:VEVENT
 BEGIN:VEVENT
-UID:myh36hz218@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:9aq9cndq5bq@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270420T000000Z
 DTEND:20270423T000000Z
 SUMMARY:PyCon DE 2027
@@ -274,8 +274,8 @@ URL:https://2027.pycon.de/
 LOCATION:HCC Heidelberg, Heidelberg, Germany
 END:VEVENT
 BEGIN:VEVENT
-UID:qyra93yvazi@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:gl76r1ppln@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270502T000000Z
 DTEND:20270505T000000Z
 SUMMARY:Write the Docs Portland 2027
@@ -284,8 +284,8 @@ URL:https://www.writethedocs.org/conf/portland/2027/
 LOCATION:Revolution Hall, Portland, Oregon, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:777jj4ehgnm@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:ihvf2dlivt@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270512T000000Z
 DTEND:20270519T000000Z
 SUMMARY:PyCon US 2027
@@ -294,8 +294,8 @@ URL:https://us.pycon.org/2027/
 LOCATION:Long Beach Convention and Entertainment Center, Long Beach, California, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:al9wod3f5l@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:s87596tfi5k@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270517T000000Z
 DTEND:20270520T000000Z
 SUMMARY:Open Source Summit North America 2027
@@ -304,8 +304,8 @@ URL:https://events.linuxfoundation.org/open-source-summit-north-america/
 LOCATION:Vancouver, British Columbia, Canada
 END:VEVENT
 BEGIN:VEVENT
-UID:szj5i3lsib@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:9ew4djfnnt@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270524T000000Z
 DTEND:20270530T000000Z
 SUMMARY:RustWeek 2027
@@ -314,8 +314,8 @@ URL:https://2027.rustweek.org/
 LOCATION:Utrecht, Netherlands
 END:VEVENT
 BEGIN:VEVENT
-UID:yqq2b3hah8@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:6pwvjgsp205@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270527T000000Z
 DTEND:20270530T000000Z
 SUMMARY:WordCamp Europe 2027
@@ -324,8 +324,8 @@ URL:https://europe.wordcamp.org/2027/
 LOCATION:FYCMA, Málaga, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:6cxsgmhaj7@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:jpfndk7zfxh@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270602T000000Z
 DTEND:20270606T000000Z
 SUMMARY:PyCon Italia 2027
@@ -334,8 +334,8 @@ URL:https://2027.pycon.it/
 LOCATION:Bologna, Italy
 END:VEVENT
 BEGIN:VEVENT
-UID:a4p90b6t7fo@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:0u6ogavadjf@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270605T000000Z
 DTEND:20270607T000000Z
 SUMMARY:T-DOSE 2027
@@ -344,8 +344,8 @@ URL:https://www.t-dose.org/
 LOCATION:Weeffabriek, Geldrop, Netherlands
 END:VEVENT
 BEGIN:VEVENT
-UID:adehg4imo1f@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:namu392u36h@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270611T000000Z
 DTEND:20270613T000000Z
 SUMMARY:PG DATA 2027
@@ -354,8 +354,8 @@ URL:https://www.postgresql.org/about/event/pg-data-2027-2603/
 LOCATION:Chicago, Illinois, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:xp5doiwl6t@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:75zd0ivk3u@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270614T000000Z
 DTEND:20270618T000000Z
 SUMMARY:GopherCon Europe 2027
@@ -364,8 +364,8 @@ URL:https://www.gophercon.eu/
 LOCATION:Umweltforum, Berlin, Germany
 END:VEVENT
 BEGIN:VEVENT
-UID:9e2xk87toxa@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:260550ucvn8@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270618T000000Z
 DTEND:20270620T000000Z
 SUMMARY:PyCon Thailand 2027
@@ -374,8 +374,8 @@ URL:https://th.pycon.org/
 LOCATION:Avani Sukhumvit Bangkok Hotel, Bangkok, Thailand
 END:VEVENT
 BEGIN:VEVENT
-UID:eaj2gjidgf6@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:awm6sao7bj9@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270805T000000Z
 DTEND:20270809T000000Z
 SUMMARY:FOSSY 2027
@@ -384,8 +384,8 @@ URL:https://sfconservancy.org/fossy/
 LOCATION:University of British Columbia, Vancouver, British Columbia, Canada
 END:VEVENT
 BEGIN:VEVENT
-UID:j9hrmwr7yy@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:9idto8qua9e@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270809T000000Z
 DTEND:20270815T000000Z
 SUMMARY:JuliaCon Global 2027
@@ -394,8 +394,8 @@ URL:https://juliacon.org/2027/
 LOCATION:Tallinn University of Technology, Tallinn, Estonia
 END:VEVENT
 BEGIN:VEVENT
-UID:acr0sem38nt@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:gra3q67jfna@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270825T000000Z
 DTEND:20270827T000000Z
 SUMMARY:KubeCon + CloudNativeCon Japan 2027
@@ -404,8 +404,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/
 LOCATION:Yokohama, Japan
 END:VEVENT
 BEGIN:VEVENT
-UID:h6qz6u5ifhj@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:irgdvcrasgr@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270904T000000Z
 DTEND:20270906T000000Z
 SUMMARY:FrOSCon
@@ -414,8 +414,8 @@ URL:https://froscon.org/en/
 LOCATION:Hochschule Bonn-Rhein-Sieg, Sankt Augustin, Germany
 END:VEVENT
 BEGIN:VEVENT
-UID:ox0r3pigfqs@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:7vm6q7ijdec@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270905T000000Z
 DTEND:20270912T000000Z
 SUMMARY:DebConf27
@@ -424,8 +424,8 @@ URL:https://wiki.debian.org/DebConf/27
 LOCATION:Asahikawa, Japan
 END:VEVENT
 BEGIN:VEVENT
-UID:qamfe7kk7ro@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:br67cl9deqc@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270907T000000Z
 DTEND:20270911T000000Z
 SUMMARY:RustConf 2027
@@ -434,8 +434,8 @@ URL:https://rustconf.com/
 LOCATION:Vancouver, BC, Canada & Online
 END:VEVENT
 BEGIN:VEVENT
-UID:yogubh5ktme@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:lco1dp6j44r@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270908T000000Z
 DTEND:20270910T000000Z
 SUMMARY:Open Source Hardware Conference (OSHOP) 2027
@@ -444,8 +444,8 @@ URL:https://www.oshop-network.de/konferenz-2026/
 LOCATION:Pending
 END:VEVENT
 BEGIN:VEVENT
-UID:hpg4m4gm00i@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:krn6pyrh9w@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270909T000000Z
 DTEND:20270911T000000Z
 SUMMARY:Open Nexus India 2027
@@ -454,8 +454,8 @@ URL:https://events.linuxfoundation.org/open-nexus-india/
 LOCATION:Bengaluru, India
 END:VEVENT
 BEGIN:VEVENT
-UID:zwhsd6ilrdc@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:qldlrrmvedm@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270913T000000Z
 DTEND:20270918T000000Z
 SUMMARY:DjangoCon US 2027
@@ -464,8 +464,8 @@ URL:https://2027.djangocon.us/
 LOCATION:Riverside Convention Center, Riverside, California, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:2fd4ma6nlhm@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:8fc60io9mfm@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270915T000000Z
 DTEND:20270917T000000Z
 SUMMARY:AGNTCon + MCPCon Europe 2027
@@ -474,8 +474,8 @@ URL:https://events.linuxfoundation.org/agntcon-mcpcon-europe-2027/
 LOCATION:London, England
 END:VEVENT
 BEGIN:VEVENT
-UID:m2o0vlf5e8c@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:rhoahn2qlm@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270917T000000Z
 DTEND:20270919T000000Z
 SUMMARY:Texas Linux Fest 2027
@@ -484,8 +484,8 @@ URL:https://www.texaslinuxfest.org/
 LOCATION:Texas, USA (venue TBA)
 END:VEVENT
 BEGIN:VEVENT
-UID:uuxmjuysine@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:nqwli3100hg@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270918T000000Z
 DTEND:20270925T000000Z
 SUMMARY:CppCon 2027
@@ -494,8 +494,8 @@ URL:https://cppcon.org/
 LOCATION:Aurora, Colorado, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:o5zthbc92h@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:ieqcpskt1om@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270920T000000Z
 DTEND:20270923T000000Z
 SUMMARY:Open Source Summit Europe 2027
@@ -504,8 +504,8 @@ URL:https://events.linuxfoundation.org/open-source-summit-europe-2027/
 LOCATION:Glasgow, Scotland
 END:VEVENT
 BEGIN:VEVENT
-UID:f92r81gql2n@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:h6ac8asitqs@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270920T000000Z
 DTEND:20270923T000000Z
 SUMMARY:Embedded Open Source Summit Europe
@@ -514,8 +514,8 @@ URL:https://events.linuxfoundation.org/embedded-open-source-summit-europe/
 LOCATION:Glasgow, Scotland
 END:VEVENT
 BEGIN:VEVENT
-UID:lxoi65d1d8@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:uprkctmvt5@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20270929T000000Z
 DTEND:20271001T000000Z
 SUMMARY:LF Energy Summit Europe 2027
@@ -524,8 +524,8 @@ URL:https://events.linuxfoundation.org/lfenergysummit-europe-2027/
 LOCATION:Amsterdam, Netherlands
 END:VEVENT
 BEGIN:VEVENT
-UID:3f8i4ic7ikm@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:nap4ybyx7c@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20271004T000000Z
 DTEND:20271008T000000Z
 SUMMARY:OCP Global Summit 2027
@@ -534,8 +534,8 @@ URL:https://www.opencompute.org/events/ocp-summit/2027-ocp-global-summit
 LOCATION:Moscone Center, San Francisco, CA, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:xif4jlnbd1j@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:jydsvc8qxu@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20271006T000000Z
 DTEND:20271008T000000Z
 SUMMARY:PyTorch Conference 2027
@@ -544,8 +544,8 @@ URL:https://events.linuxfoundation.org/pytorch-conference-2027/
 LOCATION:San Jose, CA, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:t0lcyem9ttr@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:y4a6l4m21fc@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20271012T000000Z
 DTEND:20271015T000000Z
 SUMMARY:ROSCon Global 2027
@@ -554,8 +554,8 @@ URL:https://roscon.ros.org/2027/
 LOCATION:ICE Kraków Congress Centre, Kraków, Poland
 END:VEVENT
 BEGIN:VEVENT
-UID:oj89cp9lbe8@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:ba0a3ynqmnk@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20271014T000000Z
 DTEND:20271016T000000Z
 SUMMARY:Open Source Summit Korea 2027
@@ -564,8 +564,8 @@ URL:https://events.linuxfoundation.org/open-source-summit-korea/
 LOCATION:Seoul, South Korea
 END:VEVENT
 BEGIN:VEVENT
-UID:842slw56x8s@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:armne7i0ew9@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20271017T000000Z
 DTEND:20271020T000000Z
 SUMMARY:All Things Open 2027
@@ -574,8 +574,8 @@ URL:https://allthingsopen.org/events/all-things-open-2027
 LOCATION:Raleigh Convention Center, Raleigh, NC, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:tgzx58mp53e@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:y9vhz61wnhf@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20271101T000000Z
 DTEND:20271103T000000Z
 SUMMARY:AGNTSummit New York City 2027
@@ -584,8 +584,8 @@ URL:https://events.linuxfoundation.org/agntsummit-new-york-city/
 LOCATION:New York, NY, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:q01aoytcwv@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:syrhiyoa4g8@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20271103T000000Z
 DTEND:20271106T000000Z
 SUMMARY:Nerdearla España 2027
@@ -594,8 +594,8 @@ URL:https://nerdearla.com/en/sp/
 LOCATION:La Nave, Madrid, Spain
 END:VEVENT
 BEGIN:VEVENT
-UID:gk547xj0u38@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:blr1q28yqqo@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20271108T000000Z
 DTEND:20271112T000000Z
 SUMMARY:KubeCon + CloudNativeCon North America 2027
@@ -604,8 +604,8 @@ URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2027
 LOCATION:New Orleans, LA, USA
 END:VEVENT
 BEGIN:VEVENT
-UID:mkkcfo1bpve@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:lq58vzkmbt8@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20271117T000000Z
 DTEND:20271119T000000Z
 SUMMARY:AGNTSummit Nairobi 2027
@@ -614,8 +614,8 @@ URL:https://events.linuxfoundation.org/agntsummit-nairobi/
 LOCATION:Nairobi, Kenya
 END:VEVENT
 BEGIN:VEVENT
-UID:xbkehhn536p@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:nbzfwx3gie8@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20271206T000000Z
 DTEND:20271209T000000Z
 SUMMARY:Open Source Summit Japan 2027
@@ -624,8 +624,8 @@ URL:https://events.linuxfoundation.org/open-source-summit-japan-2027/
 LOCATION:Tokyo, Japan
 END:VEVENT
 BEGIN:VEVENT
-UID:36p7bxgjxpx@opensourceevents.com
-DTSTAMP:20261229T000000Z
+UID:c006cv04hp@opensourceevents.com
+DTSTAMP:20261230T000000Z
 DTSTART:20271209T000000Z
 DTEND:20271211T000000Z
 SUMMARY:Open Compliance Summit 2027
